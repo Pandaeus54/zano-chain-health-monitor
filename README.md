@@ -7,7 +7,6 @@ It is the third Zano Quest Ecosystem Contribution built in this series
 Monitor).
 
 Repository: https://github.com/Pandaeus54/zano-chain-health-monitor
-(placeholder until published)
 
 ## What it watches
 
