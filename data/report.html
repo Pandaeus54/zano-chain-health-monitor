@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zano Chain Health and Fork-Readiness Monitor - report</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 860px; margin: 2em auto; padding: 0 1em; color: #222; }
+h1 { font-size: 1.6em; } h2 { font-size: 1.2em; margin-top: 1.5em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+th, td { border: 1px solid #ccc; padding: 4px 8px; text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+.alert { padding: 0.5em 0.8em; border-left: 4px solid #888; background: #f5f5f5; }
+.alert.alert { border-color: #b3261e; background: #fdecea; }
+.alert.ok { border-color: #2e7d32; background: #e8f5e9; }
+.big { font-size: 2em; font-weight: bold; }
+.muted { color: #555; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Zano Chain Health and Fork-Readiness Monitor 0.1.0</h1>
+<p class="muted">Community monitoring tool. Not affiliated with Zano, the
+Zano explorer, or hyle-team. Data sources are public feeds, no API key,
+no wallet, no sign-in. Report generated 2026-12-07T07:48:12Z from 8 round(s).</p>
+<h2>Latest round (2026-12-07T07:48:07Z)</h2>
+<p><span class="big">11.8%</span> fork share (25 alts in the last 2.49 h, lag 1 blocks)</p>
+<p class="alert alert">ALERT: readiness: explorer daemon 2.2.3.600 is 9 builds behind latest 2.2.3.609</p>
+<h2>Fork share trend</h2>
+<svg width="760" height="220" viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg"><polyline points="40.0,122.4 127.4,121.6 214.9,126.6 302.3,130.4 389.7,130.4 477.1,128.1 564.6,143.4 652.0,56.6" fill="none" stroke="#b3541e" stroke-width="2"/><circle cx="40.0" cy="122.4" r="3" fill="#b3541e"/><circle cx="127.4" cy="121.6" r="3" fill="#b3541e"/><circle cx="214.9" cy="126.6" r="3" fill="#b3541e"/><circle cx="302.3" cy="130.4" r="3" fill="#b3541e"/><circle cx="389.7" cy="130.4" r="3" fill="#b3541e"/><circle cx="477.1" cy="128.1" r="3" fill="#b3541e"/><circle cx="564.6" cy="143.4" r="3" fill="#b3541e"/><circle cx="652.0" cy="56.6" r="3" fill="#b3541e"/><text x="40.0" y="114.4" font-size="10" fill="#555">10.4%</text><text x="127.4" y="113.6" font-size="10" fill="#555">10.4%</text><text x="214.9" y="118.6" font-size="10" fill="#555">10.3%</text><text x="302.3" y="122.4" font-size="10" fill="#555">10.2%</text><text x="389.7" y="122.4" font-size="10" fill="#555">10.2%</text><text x="477.1" y="120.1" font-size="10" fill="#555">10.2%</text><text x="564.6" y="135.4" font-size="10" fill="#555">9.9%</text><text x="652.0" y="48.6" font-size="10" fill="#555">11.8%</text><text x="40" y="216" font-size="10" fill="#555">2026-12-07</text><text x="750" y="216" font-size="10" fill="#555" text-anchor="end">2026-12-07</text></svg>
+<h2>Latest panel values</h2>
+<table>
+<tr><th>Panel</th><th>Value</th><th>Source</th></tr>
+<tr><td>Height</td><td>3,935,911</td><td>tip 3,935,910</td></tr><tr><td>Hashrate</td><td>268.1 GH/s</td><td>350-block window</td></tr><tr><td>Total coins</td><td>15,532,695.91 ZANO</td><td>get_info</td></tr><tr><td>Tx per day</td><td>1118</td><td>get_info</td></tr><tr><td>Block time</td><td>379 s / 10 blocks, 1564 s / 30 blocks</td><td>get_info</td></tr><tr><td>Block rate</td><td>1.25 blocks/min</td><td>last 120 blocks, 95.8 min span</td></tr><tr><td>PoW/PoS split</td><td>PoW 60 (50.0%), PoS 60 (50.0%)</td><td>calibration ok</td></tr><tr><td>Empty blocks</td><td>95 (79.2%)</td><td>miner tx only, tr_count == 1</td></tr><tr><td>User tx per block</td><td>0.45</td><td>window</td></tr><tr><td>Fees in window</td><td>0.54 ZANO</td><td>window</td></tr><tr><td>Fork share</td><td>11.8%</td><td>25 alts in 2.49 h</td></tr><tr><td>Alt rate</td><td>10.04 alts/hour</td><td>newest 25 alts</td></tr><tr><td>Alt lag</td><td>1 blocks</td><td>newest alt height 3,935,910</td></tr><tr><td>Alt PoS share</td><td>92.0%</td><td>newest 25 alts</td></tr><tr><td>Alt count gap</td><td>get_info 144 vs endpoint rows (spike) 115, gap 29</td><td>OPEN QUESTION</td></tr><tr><td>Mempool</td><td>4 tx, oldest age 76 s</td><td>fees 0.01-0.01 ZANO</td></tr><tr><td>Explorer daemon</td><td>2.2.3.600</td><td>vs latest 2.2.3.609: behind</td></tr><tr><td>Hard forks</td><td>8 of 8 active</td><td>HF8: upcoming - activation height not announced (by design, hard-fork booster)</td></tr><tr><td>Staked (est)</td><td>11,812,615.24 ZANO (76.05%), APY 2.2247%</td><td>status unstable, no source timestamp</td></tr>
+</table>
+<h2>Feed status</h2>
+<table>
+<tr><th>Feed</th><th>Status</th><th>Source timestamp</th><th>Attempts</th></tr>
+<tr><td>alt</td><td>ok</td><td>2026-12-07T07:44:40Z</td><td>1</td></tr><tr><td>blocks</td><td>ok</td><td>2026-12-07T07:44:40Z</td><td>1</td></tr><tr><td>get_info</td><td>ok</td><td>2026-12-07T07:44:40Z</td><td>1</td></tr><tr><td>github</td><td>ok</td><td>2026-12-07T07:48:07Z</td><td>1</td></tr><tr><td>homepage</td><td>ok</td><td>none (fetch time only)</td><td>1</td></tr><tr><td>pool</td><td>ok</td><td>2026-12-07T07:46:52Z</td><td>1</td></tr>
+</table>
+<h2>History</h2>
+<table>
+<tr><th>Fetched (UTC)</th><th>Height</th><th>Fork share</th><th>PoW/PoS</th>
+<th>Alt lag</th><th>Feeds OK</th><th>Alerts</th></tr>
+<tr><td>2026-12-07T07:48:07Z</td><td>3,935,911</td><td>11.8%</td><td>60/60</td><td>1</td><td>6/6</td><td>readiness: explorer daemon 2.2.3.600 is 9 builds behind latest 2.2.3.609</td></tr><tr><td>2026-12-07T07:23:20Z</td><td>3,935,882</td><td>9.9%</td><td>63/57</td><td>2</td><td>6/6</td><td>readiness: explorer daemon 2.2.3.600 is 9 builds behind latest 2.2.3.609</td></tr><tr><td>2026-12-07T07:20:56Z</td><td>3,935,881</td><td>10.2%</td><td>63/57</td><td>1</td><td>6/6</td><td>readiness: explorer daemon 2.2.3.600 is 9 builds behind latest 2.2.3.609</td></tr><tr><td>2026-12-07T07:18:23Z</td><td>3,935,880</td><td>10.2%</td><td>64/56</td><td>4</td><td>6/6</td><td>readiness: explorer daemon 2.2.3.600 is 9 builds behind latest 2.2.3.609</td></tr><tr><td>2026-12-07T07:17:09Z</td><td>3,935,880</td><td>10.2%</td><td>-</td><td>4</td><td>6/6</td><td>readiness: explorer daemon 2.2.3.600 is 9 builds behind latest 2.2.3.609</td></tr><tr><td>2026-12-07T07:15:50Z</td><td>3,935,879</td><td>10.3%</td><td>64/56</td><td>3</td><td>6/6</td><td>readiness: explorer daemon 2.2.3.600 is 9 builds behind latest 2.2.3.609</td></tr><tr><td>2026-12-07T07:14:32Z</td><td>3,935,877</td><td>10.4%</td><td>65/55</td><td>1</td><td>5/6</td><td>readiness: explorer daemon 2.2.3.600 is 9 builds behind latest 2.2.3.609</td></tr><tr><td>2026-12-07T07:10:16Z</td><td>3,935,875</td><td>10.4%</td><td>65/55</td><td>24</td><td>6/6</td><td>readiness: explorer daemon 2.2.3.600 is 9 builds behind latest 2.2.3.609</td></tr>
+</table>
+<p>Chain grew by 36 blocks since the first round (2026-12-07T07:10:16Z, computed from this monitor's own history).</p>
+<h2>How the numbers are computed</h2>
+<p>Block type "0" = PoS, "1" = PoW, re-verified every run against the
+get_info anchors (last PoW timestamp and last PoS timestamp minus the
+PoS timestamp shift); when calibration fails the split is UNKNOWN.
+Fork share = alt count / (alt count + main blocks produced in the same
+span), where the span comes from the newest 25 alts (actual_timestamp,
+never the shifted timestamp) and main blocks from the measured block
+rate of the same round. Lag = get_info height - newest alt height.
+Reorg depth is never claimed: alt blocks carry no prev_id. Staking is
+(est) only: the homepage cards carry no timestamp. Alert when a feed
+value is stale over 1 hour, when the explorer daemon is behind the
+latest release, or when HF8 newly appears in the release notes or the
+hard-fork array.</p>
+<p class="muted">Nothing here is financial advice. Block size and tx volume
+are never reported: the explorer returns "0" for both because amounts
+are hidden. See README.md and VERIFIKASI.md.</p>
+</body>
+</html>
